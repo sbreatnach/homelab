@@ -15,7 +15,7 @@
 
 - name: download Postgresql JDBC driver
   get_url:
-    url: https://jdbc.postgresql.org/download/postgresql-42.7.8.jar
+    url: https://jdbc.postgresql.org/download/postgresql-42.7.15.jar
     dest: /home/auth/keycloak-{{ keycloak.version }}/modules/system/layers/keycloak/org/postgresql/main/postgresql.jar
     owner: auth
 

@@ -53,7 +53,7 @@
   block:
     - name: download web client
       unarchive:
-        src: https://github.com/vector-im/element-web/releases/download/{{ matrix.web_version }}/element-{{ matrix.web_version }}.tar.gz
+        src: https://github.com/element-hq/element-web/releases/download/{{ matrix.web_version }}/element-{{ matrix.web_version }}.tar.gz
         dest: /tmp
         remote_src: true
 
