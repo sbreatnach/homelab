@@ -1,5 +1,5 @@
 keycloak:
-  version: 26.8.2
+  version: 26.8.3
 openldap:
   # passwords here can be generated using slappasswd
   admin_password: dummy
